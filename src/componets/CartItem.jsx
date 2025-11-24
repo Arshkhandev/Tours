@@ -1,7 +1,7 @@
 import React from 'react'
 import { AiTwotoneDelete } from 'react-icons/ai';
 import { useDispatch } from 'react-redux';
-import { remove } from '../redux/slice/CartSlice';
+import {remove} from "../redux/Slice/CartSlice";
 
 const CartItem = ({post,postIndex}) => {
     const dispatch = useDispatch();
@@ -11,7 +11,7 @@ const CartItem = ({post,postIndex}) => {
     }
   return (
     <div className="flex items-start bg-white p-4 rounded-lg shadow-sm gap-4">
-  <div className="w-24 h-24 flex-shrink-0">
+  <div className="w-24 h-24 shrink-0">
     <img src={post.image} alt="img" className="w-full h-full object-contain" />
   </div>
   <div className="flex-1 space-y-1">
