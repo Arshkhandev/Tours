@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import Spinner from "../componets/Spinner"
-import Product from "../componets/Product"
+import Spinner from '../componets/Spinner';
+import Product from '../componets/Product';
 
 const Home = () => {
 

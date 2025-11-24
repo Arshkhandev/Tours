@@ -1,7 +1,6 @@
-import React from 'react'
-import { AiTwotoneDelete } from 'react-icons/ai';
-import { useDispatch } from 'react-redux';
-import {remove} from "../redux/Slice/CartSlice";
+import {AiTwotoneDelete} from "react-icons/ai"
+import { useDispatch } from 'react-redux'
+import {remove} from "../redux/Slice/CartSlice"
 
 const CartItem = ({post,postIndex}) => {
     const dispatch = useDispatch();

@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux';
-import { add, remove } from '../redux/slice/CartSlice';
-import { toast } from 'react-toastify';
+import {add,remove} from "../redux/Slice/CartSlice"
+import {toast} from "react-toastify";
 
 const Product = ({post}) => {
     const cart = useSelector((state) => state.cart);

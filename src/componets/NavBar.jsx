@@ -1,7 +1,7 @@
 import React from 'react'
-import { NavLink } from 'react-router-dom'
+import { NavLink } from 'react-router-dom';
 import logo from "../assets/logo.png"
-import { MdShoppingCart } from "react-icons/md";
+import {MdShoppingCart} from "react-icons/md"
 
 const NavBar = () => {
   return (

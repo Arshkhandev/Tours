@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { useSelector } from 'react-redux'
-import CartItem from "../componets/CartItem"
+import CartItem from '../componets/CartItem'
 import { NavLink } from 'react-router-dom'
 
 

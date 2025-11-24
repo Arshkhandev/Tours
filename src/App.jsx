@@ -1,8 +1,8 @@
-import './App.css'
-import { Routes,Route} from 'react-router-dom'
+import "./App.css"
+import {Route,Routes} from "react-router-dom"
 import Home from "./pages/Home"
 import Cart from "./pages/Cart"
-import NavBar from './componets/NavBar'
+import NavBar from "./componets/NavBar"
 
 
 function App() {
