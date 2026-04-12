@@ -21,7 +21,11 @@ const Product = ({post}) => {
   return (
    <div className="bg-white p-4 rounded-lg shadow-md flex flex-col items-center text-center hover:scale-[1.02] transition">
   <div className="h-40 w-full flex justify-center items-center mb-4">
-    <img src={post.image} alt="img" className="h-full object-contain" />
+    <img 
+        src={post.thumbnail} 
+        alt={post.title}
+        className="h-40 w-full object-contain mb-4"
+      />
   </div>
   <div className="text-lg font-semibold truncate w-full mb-2">{post.title}</div>
   <div className="text-sm text-gray-500 mb-2 line-clamp-2">{post.description}</div>

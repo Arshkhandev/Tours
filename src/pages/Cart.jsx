@@ -31,6 +31,7 @@ const Cart = () => {
           <div className="text-2xl font-semibold">Your Cart Summary</div>
           <div className="text-gray-600">Total Items: {cart.length}</div>
           <div className="text-xl font-bold text-green-600">Total Amount: ${totalAmount}</div>
+           <button className='flex place-items-baseline bg-green-300 rounded-lg text-center h-[50px] w-[100px] pt-3 pl-4'>CheckOut</button>
         </div>
       </div>
     ) : (
